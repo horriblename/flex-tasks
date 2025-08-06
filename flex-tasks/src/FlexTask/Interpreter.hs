@@ -133,6 +133,7 @@ genFlexInst
         setTopLevelModules ["TaskData", "Global", "TaskSettings"]
         setImports [
             "Capabilities.Alloy.IO"
+          , "Control.Monad.Catch"
           , "Control.Monad.Random"
           , "Data.Generics.Text"
           , "Data.Map"
