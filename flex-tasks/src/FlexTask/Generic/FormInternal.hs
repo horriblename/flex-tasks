@@ -223,7 +223,7 @@ Use if both of the following is true:
 -}
 newtype SingleChoiceSelection = SingleChoiceSelection
   {getAnswer :: Maybe Int -- ^ Retrieve the selected option. @Nothing@ if none.
-  } deriving (Show,Eq,Generic)
+  } deriving (Show,Data,Eq,Generic)
 {- |
 Same as `SingleChoiceSelection`, but for multiple choice input.
 Use if both of the following is true:
@@ -255,7 +255,7 @@ Use if both of the following is true:
 -}
 newtype MultipleChoiceSelection = MultipleChoiceSelection
   { getAnswers :: [Int] -- ^ Retrieve the list of selected options. @[]@ if none.
-  } deriving (Show,Eq,Generic)
+  } deriving (Show,Data,Eq,Generic)
 
 
 -- | Value with no option selected.
